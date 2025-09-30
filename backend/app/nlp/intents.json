@@ -1,0 +1,12 @@
+{
+  "intents": [
+    {"name": "greeting", "examples": ["hi","hello","hey"]},
+    {"name": "goodbye", "examples": ["bye","goodbye","see you"]},
+    {"name": "ask_course", "examples": ["how to learn AI","ai roadmap","machine learning"]},
+    {"name": "support", "examples": ["help","issue","problem"]},
+    {"name": "ask_features", "examples": ["what can you do","features","capabilities"]},
+    {"name": "smalltalk", "examples": ["how are you","what's up","how's it going"]},
+    {"name": "account_issue", "examples": ["forgot password","can't login","reset password"]},
+    {"name": "fallback", "examples": []}
+  ]
+}

@@ -1,0 +1,12 @@
+{"session_id": "demo123", "role": "user", "text": "hii", "meta": {}, "ts": "2025-09-27T21:55:16.478852"}
+{"session_id": "demo123", "role": "bot", "text": "Sorry, I didn\u2019t understand. Can you rephrase?", "meta": {"intent": "fallback", "score": 0.0}, "ts": "2025-09-27T21:55:16.480087"}
+{"session_id": "demo123", "role": "user", "text": "hello", "meta": {}, "ts": "2025-09-27T21:55:26.847785"}
+{"session_id": "demo123", "role": "bot", "text": "Hello! \ud83d\udc4b How can I help you today?", "meta": {"intent": "greeting", "score": 0.9}, "ts": "2025-09-27T21:55:26.848372"}
+{"session_id": "demo123", "role": "user", "text": "do you know my name ", "meta": {}, "ts": "2025-09-27T21:55:40.647281"}
+{"session_id": "demo123", "role": "bot", "text": "Goodbye! Have a great day!", "meta": {"intent": "goodbye", "score": 0.9}, "ts": "2025-09-27T21:55:40.648050"}
+{"session_id": "demo123", "role": "user", "text": "hey ", "meta": {}, "ts": "2025-09-27T21:55:45.722253"}
+{"session_id": "demo123", "role": "bot", "text": "Hello! \ud83d\udc4b How can I help you today?", "meta": {"intent": "greeting", "score": 0.9}, "ts": "2025-09-27T21:55:45.722826"}
+{"session_id": "demo123", "role": "user", "text": "listen", "meta": {}, "ts": "2025-09-27T21:55:49.806825"}
+{"session_id": "demo123", "role": "bot", "text": "Sorry, I didn\u2019t understand. Can you rephrase?", "meta": {"intent": "fallback", "score": 0.0}, "ts": "2025-09-27T21:55:49.807548"}
+{"session_id": "demo123", "role": "user", "text": "focus", "meta": {}, "ts": "2025-09-27T21:55:58.667053"}
+{"session_id": "demo123", "role": "bot", "text": "Sorry, I didn\u2019t understand. Can you rephrase?", "meta": {"intent": "fallback", "score": 0.0}, "ts": "2025-09-27T21:55:58.667691"}
